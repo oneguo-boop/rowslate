@@ -1,0 +1,43 @@
+name: Publish RowSlate to VS Code Marketplace
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag to publish'
+        required: true
+        default: 'v0.1.0'
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Determine release tag
+        id: tag
+        run: |
+          if [ "${{ github.event_name }}" = "release" ]; then
+            echo "tag=${{ github.event.release.tag_name }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "tag=${{ inputs.tag }}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Download VSIX asset from GitHub Release
+        run: |
+          TAG="${{ steps.tag.outputs.tag }}"
+          VER="${TAG#v}"
+          curl -fSL "https://github.com/${{ github.repository }}/releases/download/${TAG}/rowslate-${VER}.vsix" -o rowslate.vsix
+          ls -lh rowslate.vsix
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Publish to VS Code Marketplace via Trusted Publishing (OIDC)
+        run: npx --yes @vscode/vsce@^4.1.1 publish --oidc --packagePath rowslate.vsix --skip-duplicate
