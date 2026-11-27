@@ -1,0 +1,7 @@
+Copyright (c) 2026 Lukas Labs (https://lukaslabs.top). All rights reserved.
+
+RowSlate is proprietary software licensed for free personal and commercial use in its Free tier,
+and licensed per active Pro License Key (up to 3 devices per key) for Pro features.
+Redistribution or reverse-engineering of Pro license checks is prohibited.
+
+Third-party open-source components bundled with RowSlate retain their respective MIT / Apache-2.0 licenses.
