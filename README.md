@@ -2,6 +2,10 @@
 
 **Zero-dependency, local-first data workbench for VS Code, Cursor, Windsurf, and Open VSX editors.**
 
+- **Install in VS Code:** [VS Code Marketplace (`lukaslabs.rowslate`)](https://marketplace.visualstudio.com/items?itemName=lukaslabs.rowslate)
+- **Install in Cursor / Windsurf / VSCodium:** [Open VSX Registry (`lukaslabs.rowslate`)](https://open-vsx.org/extension/lukaslabs/rowslate)
+- **Offline `.vsix`:** [GitHub Releases](https://github.com/oneguo-boop/rowslate/releases/latest) · **Zero-upload browser companions:** [Parquet Viewer](https://lukaslabs.top/tools/parquet-viewer) · [Excel/CSV/Parquet Visual Diff](https://lukaslabs.top/tools/excel-csv-diff)
+
 Open multi-gigabyte **Apache Parquet**, **SQLite** (`.sqlite`, `.sqlite3`, `.db`, `.vscdb`), **Excel** (`.xlsx`), **CSV/TSV**, and **JSONL/NDJSON** files right inside your editor—with **no 200 MB paywall**, **no native binary crashes**, and **primary-key Visual Git Diff** for binary and tabular files.
 
 ---
