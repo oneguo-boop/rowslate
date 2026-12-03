@@ -7,7 +7,15 @@
 - **67-Second Demo Video:** [Watch on YouTube](https://youtu.be/832XRkKoM8E) · **Offline `.vsix`:** [GitHub Releases](https://github.com/oneguo-boop/rowslate/releases/latest)
 - **Zero-Upload Browser Companions (with 1-click offline sample files):** [Parquet Viewer](https://lukaslabs.top/tools/parquet-viewer) · [Excel / CSV / Parquet Visual Diff](https://lukaslabs.top/tools/excel-csv-diff)
 
-Open multi-gigabyte **Apache Parquet**, **SQLite** (`.sqlite`, `.sqlite3`, `.db`, `.vscdb`), **Excel** (`.xlsx`), **CSV/TSV**, and **JSONL/NDJSON** files right inside your editor—with **no 200 MB paywall**, **no native binary crashes**, and **primary-key Visual Git Diff** for binary and tabular files.
+Open multi-gigabyte **Apache Parquet**, **SQLite** (`.sqlite`, `.sqlite3`, `.db`, Cursor `state.vscdb`), **Excel** (`.xlsx`), **CSV/TSV**, and **JSONL/NDJSON** files right inside your editor—with **no 200 MB paywall**, **no native binary crashes**, and **primary-key Visual Git Diff** for binary and tabular files.
+
+![RowSlate Visual Git Diff & Multi-GB Data Grid inside VS Code and Cursor](https://lukaslabs.top/images/rowslate-workbench.png)
+
+### Measured Real-File Benchmarks (2-vCPU ARM Linux · Pure JS + WASM)
+
+![RowSlate Real-File Benchmarks: 254.5 MB SQLite in 1.0s, 2.6M-row CSV in 3ms seek, 200k-row Parquet in 38ms](https://lukaslabs.top/images/press/rowslate-slide-2-benchmarks.png)
+
+[![Watch 67-Second RowSlate Walkthrough on YouTube](https://lukaslabs.top/images/rowslate-video-thumb.png)](https://youtu.be/832XRkKoM8E)
 
 ---
 
