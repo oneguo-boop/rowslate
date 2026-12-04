@@ -3,7 +3,7 @@
 **Zero-dependency, local-first data workbench for VS Code, Cursor, Windsurf, and Open VSX editors.**
 
 - **Install in VS Code:** [VS Code Marketplace (`lukaslabs.rowslate`)](https://marketplace.visualstudio.com/items?itemName=lukaslabs.rowslate) — `code --install-extension lukaslabs.rowslate`
-- **Install in Cursor / Windsurf / VSCodium:** [Open VSX Registry (`lukaslabs.rowslate`)](https://open-vsx.org/extension/lukaslabs/rowslate) — `cursor --install-extension lukaslabs.rowslate`
+- **Install in Cursor / Windsurf / VSCodium (Verified Publisher on Cursor & Open VSX):** [Open VSX Registry (`lukaslabs.rowslate`)](https://open-vsx.org/extension/lukaslabs/rowslate) — `cursor --install-extension lukaslabs.rowslate`
 - **67-Second Demo Video:** [Watch on YouTube](https://youtu.be/832XRkKoM8E) · **Offline `.vsix`:** [GitHub Releases](https://github.com/oneguo-boop/rowslate/releases/latest)
 - **Zero-Upload Browser Companions (with 1-click offline sample files):** [Parquet Viewer](https://lukaslabs.top/tools/parquet-viewer) · [Excel / CSV / Parquet Visual Diff](https://lukaslabs.top/tools/excel-csv-diff)
 
